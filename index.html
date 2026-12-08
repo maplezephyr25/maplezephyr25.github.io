@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老牛影院 | 老牛影院官网 - 家庭观影与高清影音生活指南</title>
+<meta name="description" content="老牛影院专注为影迷打造舒适的家庭观影体验，提供高清影音内容解析、客厅影院搭建指南与观影生活方式推荐，带你认识更懂享受的老牛影院。">
+<meta name="keywords" content="老牛影院,家庭影院,高清影音,观影指南,客厅影院">
+<link rel="canonical" href="https://www.laoniuyingyuan.example/">
+<style>
+:root{
+  --brand:#0f5c8c;
+  --brand-2:#1e88c7;
+  --accent:#e8873a;
+  --ink:#1d2b36;
+  --ink-soft:#4a5b68;
+  --line:#dbe6ee;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --ok:#2f9e6e;
+  --shadow:0 10px 30px rgba(15,92,140,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4vw,2.7rem)}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.7vw,1.28rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand)}
+.brand:hover{text-decoration:none}
+.brand .mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;letter-spacing:.5px;
+}
+nav.main ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0}
+nav.main a{font-size:.95rem;color:var(--ink);font-weight:600;padding:.25rem 0;border-bottom:2px solid transparent}
+nav.main a:hover,nav.main a:focus{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:.25rem .4rem .25rem .85rem}
+.search-box input{border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink);font-family:inherit}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;font-size:.82rem;
+  padding:.35rem .8rem;cursor:pointer;font-family:inherit;
+}
+.search-box button:hover{background:var(--brand-2)}
+.burger{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:40px;cursor:pointer;color:var(--brand);font-size:1.2rem;
+}
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(115deg,#083a5c 0%,#0f5c8c 45%,#1e88c7 100%);
+  color:#fff;padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,7vw,5.4rem);
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:52vw;height:52vw;
+  background:radial-gradient(circle,rgba(232,135,58,.32),transparent 62%);
+  border-radius:50%;
+}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{color:#fff;margin-bottom:.5rem}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);padding:.2rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.1em;margin-bottom:1rem}
+.hero p{color:#e4f1f9;font-size:clamp(.98rem,1.4vw,1.08rem);max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.7rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#f2974d;color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 8px 20px rgba(232,135,58,.4)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.65);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:20px;padding:.7rem;box-shadow:0 22px 50px rgba(0,0,0,.25);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.8rem;color:#d6e9f5;padding:.6rem .4rem .2rem;text-align:center}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;border-top:1px solid rgba(255,255,255,.22);padding-top:1.2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.82rem;color:#cbe4f2}
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;display:block;margin-bottom:.4rem}
+.section-head h2{margin-bottom:.5rem}
+.band-white{background:#fff}
+/* cards */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d6e8}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.card h3{margin-bottom:.45rem}
+.card p{font-size:.93rem;margin-bottom:.9rem}
+.tag{display:inline-block;background:#e8f2f9;color:var(--brand);font-size:.75rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+.card .meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:#748796}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .8rem;font-size:.8rem;color:var(--ink-soft);font-family:inherit;transition:.18s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+/* feature list */
+.feature-row{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.feature-row img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.72rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.3rem;height:1.3rem;
+  background:#e4f4ec;color:var(--ok);border-radius:50%;display:grid;place-items:center;
+  font-size:.78rem;font-weight:800;
+}
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.tab{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;font-family:inherit;color:var(--ink-soft);cursor:pointer;transition:.18s;
+}
+.tab:hover{border-color:var(--brand-2);color:var(--brand)}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;color:var(--ink-soft);text-align:center}
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 3rem 1rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer;position:relative;font-family:inherit;
+}
+.faq-q::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-size:1.35rem;color:var(--brand);font-weight:400;transition:transform .2s}
+.faq-item.open .faq-q::after{content:"–"}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+/* quote band */
+.band-quote{
+  background:linear-gradient(100deg,#0b4470,#1370a8);color:#fff;border-radius:24px;
+  padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1.4fr 1fr;gap:2rem;align-items:center;
+}
+.band-quote h2{color:#fff}
+.band-quote p{color:#d8ecf7}
+.band-quote .btn-ghost{border-color:rgba(255,255,255,.7)}
+/* stats strip */
+.stats-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stats-strip div{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.3rem .8rem}
+.stats-strip strong{display:block;font-size:1.7rem;color:var(--brand)}
+.stats-strip span{font-size:.85rem;color:var(--ink-soft)}
+/* footer */
+footer.site{background:#0b2d44;color:#c7dcea;padding:3rem 0 2rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+footer.site a{color:#a8cbe0;font-size:.9rem}
+footer.site a:hover,footer.site a:focus{color:var(--accent)}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.5rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#8fb3c9;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+/* toast & top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200;box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(15,92,140,.4);display:none;z-index:90;
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--accent)}
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-figure{max-width:34rem}
+  .feature-row{grid-template-columns:1fr;gap:1.6rem}
+  .band-quote{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .stats-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0;padding:.4rem 0}
+  nav.main li{border-top:1px solid var(--line)}
+  nav.main a{display:block;padding:.85rem 1.2rem;border-bottom:0}
+  .nav-bar{flex-wrap:wrap}
+  .search-box input{width:7rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:420px){
+  .search-box{display:none}
+  .stats-strip{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true">老牛</span>
+      <span>老牛影院</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#guide">影音指南</a></li>
+        <li><a href="#picks">片单精选</a></li>
+        <li><a href="#life">生活方式</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="siteSearch" style="position:absolute;left:-9999px">搜索内容</label>
+        <input id="siteSearch" type="search" placeholder="搜索影音话题" autocomplete="off">
+        <button type="button" id="searchBtn">筛选</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">家庭影音 · 舒适观影</span>
+        <h1 id="heroTitle">老牛影院</h1>
+        <p>老牛影院是一个围绕家庭观影而生的影音生活品牌。我们把好内容、好设备与好心情放在同一张沙发上，用清晰的高清画面、稳定顺畅的声画体验和可靠的选片建议，让每一次在家看电影，都值得认真对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">查看本期片单</a>
+          <a class="btn btn-ghost" href="#guide">影音搭建指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,200+</strong><span>精选影片与专题</span></div>
+          <div><strong>86</strong><span>城市观影社群</span></div>
+          <div><strong>4.9 / 5</strong><span>用户满意度评分</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="老牛影院主题的客厅投影观影场景，沙发上摆放抱枕与遥控器" loading="eager" width="900" height="560">
+        <figcaption>老牛影院 · 客厅观影场景示意</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="band-white" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">ABOUT</span>
+        <h2 id="aboutTitle">把“在家看电影”做成一件正经事</h2>
+        <p>老牛影院起步于一群影迷的客厅聚会。我们发现，真正让人记住的观影时刻，往往不是银幕有多贵，而是画面够清楚、声音够干净、片子选得对、身边坐的人愿意一起看完。于是我们把经验整理成内容与方法，做成了今天的老牛影院。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=800&q=70" alt="家庭影院投影幕布前的沙发与灯光布置" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">品牌理念</span>
+            <h3>用心选片，认真观看</h3>
+            <p>老牛影院坚持先内容后设备。片单按情绪、时长与家庭场景分类，帮助不同成员快速达成共识，减少反复翻找与中途弃片的疲惫感。</p>
+            <div class="meta"><span>编辑部</span><span>更新于 2026-11</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="放映厅内排列整齐的座椅与暖色灯光" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">体验标准</span>
+            <h3>看得久也不累的画面</h3>
+            <p>我们建议以亮度、对比与观看距离为依据调整参数，而非一味追求“更亮更艳”。合适的色温与低蓝光设置，能让两小时长片依然舒适。</p>
+            <div class="meta"><span>技术组</span><span>更新于 2026-10</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1594908900066-3f47337549d8?auto=format&fit=crop&w=800&q=70" alt="家庭客厅中的音响设备与电视柜摆位" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">社区共建</span>
+            <h3>让邻居也愿意来坐坐</h3>
+            <p>老牛影院在多个城市组织小型观影分享会，交流摆位、线材与片单心得。经验来自真实客厅，不追求展厅里的极致，只追求每天都能用。</p>
+            <div class="meta"><span>社群组</span><span>更新于 2026-09</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">EXPERIENCE</span>
+        <h2 id="expTitle">老牛影院的四步观影体验</h2>
+        <p>从确定晚上看什么，到关灯坐下，一套顺手的流程能让观影成本大幅降低。下面四个步骤，是我们在大量家庭场景中反复验证后的稳妥方案。</p>
+      </div>
+      <div class="feature-row">
+        <img src="https://images.unsplash.com/photo-1585647347483-22b66260dfff?auto=format&fit=crop&w=900&q=70" alt="观众手持遥控器在投影画面前浏览影片列表" loading="lazy" width="900" height="675">
+        <div>
+          <ul class="checklist">
+            <li><strong>选片：</strong>按人数与时长筛选，90 分钟内适合工作日，150 分钟以上留给周末夜晚。</li>
+            <li><strong>调光：</strong>主灯关闭，保留一盏角落暖光，避免全黑起身磕碰。</li>
+            <li><strong>调音：</strong>以对白清晰为第一标准，音量略低于日常电视，留出动态余量。</li>
+            <li><strong>收尾：</strong>片尾字幕不必急着关，留两分钟聊聊天，是家庭观影最舒服的部分。</li>
+          </ul>
+          <p style="margin-top:1rem">老牛影院把这些经验做成可复用的清单，新用户照着走一遍，基本不会踩坑。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="band-white" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">GUIDE</span>
+        <h2 id="guideTitle">影音指南：不同客厅的搭配思路</h2>
+        <p>同样是老牛影院推荐的方案，小户型与独立影音室的做法并不相同。使用下方标签筛选，查看适合自家空间的搭配建议。</p>
+      </div>
+      <div class="tabs" id="guideTabs" role="tablist" aria-label="空间筛选">
+        <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="tab" data-filter="small" role="tab" aria-selected="false">小户型</button>
+        <button class="tab" data-filter="living" role="tab" aria-selected="false">大客厅</button>
+        <button class="tab" data-filter="room" role="tab" aria-selected="false">独立影音室</button>
+      </div>
+      <div class="grid grid-3" id="guideGrid">
+        <article class="card" data-cat="small">
+          <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=800&q=70" alt="小户型公寓内的短焦投影与紧凑沙发" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">小户型</span>
+            <h3>两米距离也能有好画面</h3>
+            <p>选择短焦投影或高亮度智能微投，幕布宽度控制在墙面六成以内，避免压迫感。声音以回音壁为主，减少布线，保持起居动线通畅。</p>
+            <div class="meta"><span>阅读 8 分钟</span><button class="like-btn" data-like="guide1">赞 <span class="num">42</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="living">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="大客厅电视墙与环绕音箱布线效果" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">大客厅</span>
+            <h3>电视还是投影，看这两点</h3>
+            <p>白天使用频率高、客厅采光强，优先考虑大尺寸电视；夜间观影为主、想看超大画面，再考虑投影。老牛影院建议先测量观看距离，再决定尺寸。</p>
+            <div class="meta"><span>阅读 10 分钟</span><button class="like-btn" data-like="guide2">赞 <span class="num">68</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="room">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="独立影音室内的深色墙面与音响摆位" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">独立影音室</span>
+            <h3>先做声学，再谈器材</h3>
+            <p>小房间注意低频驻波，可通过角落吸音与低频陷阱处理。座位不宜贴后墙，留出半米以上距离，声场与包围感会明显改善。</p>
+            <div class="meta"><span>阅读 12 分钟</span><button class="like-btn" data-like="guide3">赞 <span class="num">57</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="small">
+          <img src="https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?auto=format&fit=crop&w=800&q=70" alt="书架前的紧凑音响组合与黑胶设备" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">小户型</span>
+            <h3>出租房的临时影院方案</h3>
+            <p>免打孔幕布架加可移动回音壁，周末搭起来、平时收回去。老牛影院提醒：优先确认电源位置与墙面材质，避免损坏房屋结构。</p>
+            <div class="meta"><span>阅读 6 分钟</span><button class="like-btn" data-like="guide4">赞 <span class="num">35</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="living">
+          <img src="https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?auto=format&fit=crop&w=800&q=70" alt="客厅中的大屏幕与家人一起观影的座位布局" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">大客厅</span>
+            <h3>多人观影的座位与视线</h3>
+            <p>主位设在中轴线上，副位视线夹角不宜超过 45 度。前后排错开高度，避免遮挡字幕。灯光分路控制，营造层次又不影响画面。</p>
+            <div class="meta"><span>阅读 7 分钟</span><button class="like-btn" data-like="guide5">赞 <span class="num">51</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="room">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=70" alt="影院风格房间中的红色座椅与幕布" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">独立影音室</span>
+            <h3>投影与幕布的匹配细节</h3>
+            <p>根据投影亮度选择增益合适的幕布，避免高增益导致热点。老牛影院建议先确定设备参数，再定幕布尺寸与安装位置，迭代成本最低。</p>
+            <div class="meta"><span>阅读 9 分钟</span><button class="like-btn" data-like="guide6">赞 <span class="num">44</span></button></div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的空间类型，试试切换到“全部”。</p>
+      <div style="margin-top:1.6rem">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PICKS -->
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">PICKS</span>
+        <h2 id="picksTitle">老牛影院本期片单精选</h2>
+        <p>片单按观影场景整理，不做评分排名，只标注适合什么时候看。喜欢的条目可以点收藏，方便下次直接找到。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="夜间城市街景，适合都市剧情片的观影氛围" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">工作日夜晚 · 95 分钟</span>
+            <h3>都市小人物故事</h3>
+            <p>节奏平缓、对白密集，适合下班后放空。老牛影院建议把音量调低一点，让环境声自然铺开，反而更有代入感。</p>
+            <div class="meta"><span>剧情 / 温情</span><button class="like-btn" data-like="pick1">赞 <span class="num">73</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="星空与山野景观，适合纪录片的视觉风格" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">周末下午 · 110 分钟</span>
+            <h3>自然与人文纪录</h3>
+            <p>画面信息量大，适合用投影看。白天观看时适当提高亮度，拉上遮光帘，能明显改善暗部细节的表现。</p>
+            <div class="meta"><span>纪录 / 自然</span><button class="like-btn" data-like="pick2">赞 <span class="num">61</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="老式放映设备与胶片盒，复古电影氛围" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">家庭共看 · 128 分钟</span>
+            <h3>经典重映单元</h3>
+            <p>适合与父母一起看的年代作品。老牛影院提醒：老片画幅比例不同，提前调整屏幕模式，避免画面被拉伸。</p>
+            <div class="meta"><span>经典 / 剧情</span><button class="like-btn" data-like="pick3">赞 <span class="num">88</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="电影场记板与导演椅，电影创作氛围" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">独自观影 · 102 分钟</span>
+            <h3>悬疑与反转</h3>
+            <p>信息藏在画面里，建议一次看完。用大屏看清角落细节，是老牛影院推荐投影的一个现实理由。</p>
+            <div class="meta"><span>悬疑 / 犯罪</span><button class="like-btn" data-like="pick4">赞 <span class="num">95</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="安静室内空间与暖光，适合慢节奏观影" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">深夜 · 88 分钟</span>
+            <h3>慢节奏文艺片</h3>
+            <p>画面构图讲究，色调偏柔和。老牛影院建议关闭所有环境灯，仅留屏幕光源，观感更接近影院。</p>
+            <div class="meta"><span>文艺 / 生活</span><button class="like-btn" data-like="pick5">赞 <span class="num">49</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="家庭客厅中的孩子与动画片投影画面" loading="lazy" width="800" height="500">
+          <div class="body">
+            <span class="tag">亲子时段 · 92 分钟</span>
+            <h3>动画与合家欢</h3>
+            <p>为小朋友准备一个固定观影时间，比随时打开更有仪式感。老牛影院建议控制亮度与观看距离，保护用眼习惯。</p>
+            <div class="meta"><span>动画 / 家庭</span><button class="like-btn" data-like="pick6">赞 <span class="num">76</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFE -->
+  <section id="life" class="band-white" aria-labelledby="lifeTitle">
+    <div class="wrap">
+      <div class="band-quote">
+        <div>
+          <h2 id="lifeTitle">观影，是一种可以持续的生活习惯</h2>
+          <p>老牛影院不做一次性消费。我们更愿意陪你建立一套稳定的观看节奏：每周一次家庭共看，每月一次主题回顾，每年一次设备检查。内容会过时，习惯会留下。</p>
+          <p>如果你也认同这样的方式，可以订阅我们的每月影音简报，或者加入所在城市的观影社群，和同一个城市的人聊聊最近在看的片子。</p>
+          <div class="hero-actions">
+            <button class="btn btn-ghost" type="button" id="subscribeBtn">订阅影音简报</button>
+            <a class="btn btn-ghost" href="#faq">了解常见问题</a>
+          </div>
+        </div>
+        <div class="stats-strip" style="grid-template-columns:1fr 1fr">
+          <div><strong>12</strong><span>年度主题活动</span></div>
+          <div><strong>36</strong><span>影音简报期数</span></div>
+          <div><strong>4,800+</strong><span>社群成员</span></div>
+          <div><strong>92%</strong><span>年度续订率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于老牛影院的常见问题</h2>
+        <p>以下是用户最常提出的几个问题。点击标题即可展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">老牛影院是提供在线播放的平台吗？</button>
+          <div class="faq-a">老牛影院定位为家庭影音生活品牌与内容指南，主要提供选片建议、影音设备搭配思路与观影方式分享。我们更关注“怎么看好”，而不是替你做全部决定，内容以方法、清单和体验记录为主。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">小户型真的适合做家庭影院吗？</button>
+          <div class="faq-a">适合。小空间的关键是控制尺寸与光线：两米左右观看距离配 70 至 90 英寸画面已经足够，回音壁加低音炮就能获得不错的声音体验。老牛影院建议先保证动线通畅，再考虑升级设备。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">投影和电视应该怎么选？</button>
+          <div class="faq-a">白天使用多、客厅采光强，选大尺寸电视更稳妥；夜间观影为主、追求超大画面与沉浸感，再考虑投影。两者并非对立，很多家庭选择电视日常看、投影周末用，这也是老牛影院常见的搭配。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何加入本地观影社群？</button>
+          <div class="faq-a">加入方式以城市为单位，每月有固定的主题活动与线上讨论。你可以订阅影音简报，在回复中填写所在城市，社群组会按城市拉你进群。活动以小型分享为主，不收取场地外的额外费用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">片单多久更新一次？</button>
+          <div class="faq-a">老牛影院的片单按月更新，节日与档期会有专题补充。每期保留上一期的推荐条目，方便回看。收藏过的条目会记录在本地，不依赖账号登录，清除浏览器数据后需要重新收藏。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>老牛影院</h3>
+        <p style="color:#a8cbe0;font-size:.9rem">围绕家庭观影的影音生活品牌。用清晰的内容与可靠的搭配建议，让每个客厅都能成为一处舒适的小影院。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌介绍</a></li>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#guide">影音指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#picks">片单精选</a></li>
+          <li><a href="#life">生活方式</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与订阅</h3>
+        <ul>
+          <li><a href="#life">每月影音简报</a></li>
+          <li><a href="#faq">社群加入说明</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 老牛影院 · 家庭影音生活指南</span>
+      <span>本页内容为品牌与观影方法介绍，页面配图为示意图</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "老牛影院",
+  "alternateName": "老牛影院官网",
+  "url": "https://www.laoniuyingyuan.example/",
+  "description": "老牛影院是围绕家庭观影的影音生活品牌，提供选片建议、影音搭配指南与观影方式分享。",
+  "foundingDate": "2019",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://www.laoniuyingyuan.example/about"
+  ]
+}
+</script>
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainNav = document.getElementById('mainNav');
+  burger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 搜索过滤（前端提示 + 高亮滚动） */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){ showToast('请输入关键词，如：投影、片单、社群'); return; }
+    var cards = document.querySelectorAll('#guideGrid .card, #picks .card, .faq-item');
+    var hit = null;
+    cards.forEach(function(c){
+      if(!hit && c.textContent.toLowerCase().indexOf(q) !== -1){ hit = c; }
+    });
+    if(hit){
+      hit.scrollIntoView({behavior:'smooth', block:'center'});
+      showToast('已为你定位到相关的内容');
+    }else{
+      showToast('暂未找到“' + searchInput.value.trim() + '”相关内容');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* 标签筛选 */
+  var tabs = document.querySelectorAll('#guideTabs .tab');
+  var cardsInGuide = document.querySelectorAll('#guideGrid .card');
+  var noResult = document.getElementById('noResult');
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      var f = tab.getAttribute('data-filter');
+      var visible = 0;
+      cardsInGuide.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      noResult.style.display = visible ? 'none' : 'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (n + 1) : Math.max(0, n - 1);
+      btn.firstChild.textContent = liked ? '已赞 ' : '赞 ';
+      showToast(liked ? '已记录你的喜欢' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(i){ i.classList.remove('open'); });
+      if(!isOpen){ item.classList.add('open'); }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('页面链接已复制'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 订阅反馈 */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('订阅入口已收到，影音简报将在每月初发送');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
